@@ -1,0 +1,457 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 800;
+}
+
+p,
+li,
+nav,
+span {
+  font-family: 'Lora', serif;
+  font-weight: 400;
+}
+.site-header {
+  position: relative;
+  height: 100vh;
+  color: white;
+  overflow: hidden;
+}
+
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('../images/mainbanner.jpg');
+  background-size: cover;
+  background-position: center;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 400;            /* Regular weight */
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  color: white;
+  margin: 0 15px;
+}
+
+
+.banner {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 40px;
+  max-width: 1100px;
+}
+
+
+.banner-title {
+  margin: 0 0 8px 0;
+  font-weight: 800;
+  font-size: clamp(36px, 8vw, 96px);
+  line-height: 1.05;
+  color: #88EBF2;
+  letter-spacing: -0.015em;
+}
+
+
+.banner-subtitle {
+  margin: 0;
+  font-weight: 400;
+  font-size: clamp(16px, 3.2vw, 48px);
+  line-height: 1.1;
+  letter-spacing: 0.18em;
+  color: #ffffff;
+}
+
+
+.caption {
+  margin-top: .6rem;
+  font-size: 14px;
+  color: #cfcfcf;
+  max-width: 90ch;
+}
+
+
+.main-area {
+  background: #DDD9D8;
+}
+
+
+.container {
+  width: 960px;
+  max-width: 96%;
+  margin: 0 auto;
+  padding: 40px 0 70px;
+}
+
+
+.section-title {
+  margin: 0 0 24px;
+  font: 400 24px/1.3 'Open Sans', sans-serif;
+  letter-spacing: 0.35em;
+  color: #404040;
+  text-align: center;
+}
+
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  width: 960px;
+  max-width: 96%;
+  margin: 0 auto;
+}
+
+.card {
+  background: transparent;
+}
+
+.card:nth-child(3n) {
+  margin-right: 0;
+}
+
+.card:last-child {
+  margin-right: 0;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.card .card-body {
+  padding: 16px 18px 20px;
+}
+
+.card .card-body.accent {
+  background: #f4c9d0;
+}
+
+.card-title {
+  margin: 0 0 10px;
+  font: 400 24px/1.25 'Open Sans', sans-serif;
+  color: #222;
+}
+
+.card-text {
+  margin: 0;
+  font: 400 14px/1.6 'Lora', serif;
+  color: #333;
+}
+
+
+
+.site-footer {
+  background: #9DE7EE;
+  color: #0f2b31;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.container {
+  width: 960px;
+  margin: 0 auto;
+}
+
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.footer-wrap {
+  width: 960px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+
+
+.footer-col {
+  float: left;
+}
+
+.footer-col.left {
+  float: left;
+  width: 330px;
+}
+
+.footer-col.right {
+  float: right;
+  width: 600px;
+}
+
+
+.footer-logo {
+  height: 42px;
+  vertical-align: middle;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.brand-word {
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+.brand-word .thin {
+  font-weight: 400;
+}
+
+.tagline,
+.contact {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 6px 0 0;
+}
+
+
+.micro-heading {
+  margin: 4px 0 10px;
+  font: 400 12px/1.4 'Open Sans', sans-serif;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: #21424a;
+}
+
+
+.maps {
+  margin-top: 20px;
+}
+
+.maps .map {
+  float: left;
+  width: 260px;
+  margin-right: 0px;
+  background: #fff;
+  text-align: center;
+  font-size: 14px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.maps .map img {
+  width: 100%;
+  display: block;
+}
+
+.maps .map figcaption {
+  padding: 10px 0;
+  font-weight: bold;
+}
+
+
+.footer-links {
+  margin-top: 14px;
+  word-spacing: .6rem;
+}
+
+.footer-links a {
+  font: 400 12px/1 'Open Sans', sans-serif;
+  letter-spacing: .25em;
+  color: #21424a;
+  text-decoration: none;
+  text-transform: uppercase;
+  margin-right: 18px;
+}
+
+.footer-links a:last-child {
+  margin-right: 0;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+
+.subfooter {
+  background: #5AA9B6;
+  color: #e9f7f9;
+  padding: 10px 0;
+  font: 400 12px/1.4 'Open Sans', sans-serif;
+}
+
+.subfooter .sub-left {
+  float: left;
+  width: 50%;
+  text-align: left;
+  padding-left: 2%;
+}
+
+.subfooter .sub-right {
+  float: right;
+  width: 50%;
+  text-align: right;
+  padding-right: 2%;
+}
+
+/* Responsive stacking */
+@media (max-width: 980px) {
+
+  .footer-col.left,
+  .footer-col.right {
+    float: none;
+    width: 100%;
+    margin: 0 0 18px;
+  }
+
+  .maps .map {
+    float: none;
+    width: 100%;
+    margin: 0 0 12px;
+  }
+
+  .subfooter .sub-left,
+  .subfooter .sub-right {
+    float: none;
+    width: 100%;
+    text-align: center;
+    padding: 6px 0;
+  }
+}
+
+
+/* Contact.html */
+
+/* Top gray bar on contact page */
+.topbar {
+  background: #6e6664;
+  /* matches comp’s gray */
+  color: #fff;
+}
+
+.topbar__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.topbar .logo {
+  height: 40px;
+}
+
+.topbar .main-nav a {
+  color: #fff;
+  opacity: .9;
+}
+
+.topbar .main-nav a.active,
+.topbar .main-nav a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Page title */
+.page-title {
+  background: #eee7e0;
+  /* light beige strip in comp */
+  padding: 16px 0;
+}
+
+.page-title h1 {
+  margin: 0;
+  font: 800 28px/1.2 'Open Sans', sans-serif;
+  letter-spacing: .08em;
+  color: #2d2d2d;
+}
+
+/* Contact main area (white, full viewport height target) */
+.contact-main {
+  margin: 0;
+  padding: 0;
+}
+
+/* Two-column floats inside 960px container */
+.contact-grid {
+  margin-top: 8px;
+}
+
+.contact-map {
+  float: left;
+  width: 600px;
+}
+
+.contact-info {
+  float: right;
+  width: 285px;
+}
+
+.contact-info address,
+.contact-info .contact-line {
+  font: 400 14px/1.6 'Lora', serif;
+  /* Lora 14 Regular per notes */
+  color: #222;
+  margin: 0 0 10px;
+}
+
+.contact-info a {
+  color: #444;
+  text-decoration: none;
+  border-bottom: 1px dotted #aaa;
+}
+
+.contact-info a:hover {
+  color: #000;
+  border-bottom-color: #000;
+}
+
+/* Make it stack on small screens */
+@media (max-width: 980px) {
+
+  .contact-map,
+  .contact-info {
+    float: none;
+    width: 100%;
+  }
+
+  .contact-map iframe {
+    width: 100%;
+    height: 320px;
+  }
+}
